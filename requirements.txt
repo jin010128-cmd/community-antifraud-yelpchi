@@ -1,0 +1,7 @@
+lightgbm
+duckdb
+scipy
+scikit-learn
+pandas
+numpy
+matplotlib
