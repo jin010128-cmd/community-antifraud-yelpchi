@@ -1,0 +1,12 @@
+# 原始数据与下载的仓库（不上传）
+data_yelp/
+CARE-GNN/
+*.mat
+outputs_community/
+community_outputs.zip
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
